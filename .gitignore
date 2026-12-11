@@ -1,3 +1,4 @@
 fp-info-cache
 *.kicad_prl
 esp32-4-channel-relays-backups
+**.history\
